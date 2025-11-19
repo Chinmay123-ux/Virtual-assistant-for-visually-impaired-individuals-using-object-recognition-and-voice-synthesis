@@ -1,0 +1,2 @@
+# Virtual-assistant-for-visually-impaired-individuals-using-object-recognition-and-voice-synthesis
+Here is a version under **350 characters**:  An AI-powered assistant for visually impaired users that detects objects in real time using a custom-trained YOLO model, estimates their distance, alerts when objects disappear, and provides continuous voice feedback through a smooth, multithreaded system.
